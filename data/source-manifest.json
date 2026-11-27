@@ -1,7 +1,7 @@
 {
-  "sourceWorkbook": "Malee SEPTEMBER 69.xlsx",
-  "sourceWorkbookModified": "2026-10-26 11:56:50",
-  "generatedAt": "2026-10-26 12:00:56",
+  "sourceWorkbook": "Malee OCTOBER 69.xlsx",
+  "sourceWorkbookModified": "2026-11-27 11:44:38",
+  "generatedAt": "2026-11-27 11:45:35",
   "sheetCount": 6,
   "includedSheets": [
     "ผลไม้กระป๋อง(Month)",
@@ -15,5 +15,5 @@
     "Reference",
     "Sheet1"
   ],
-  "onlinePrivacyNote": "Public GitHub Pages copy omits the local D: workbook path."
+  "onlinePrivacyNote": "Public GitHub Pages copy omits the local workbook path."
 }

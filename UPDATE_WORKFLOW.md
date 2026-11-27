@@ -1,13 +1,13 @@
 # MALEE Trade Dashboard Update Workflow
 
-Updated source workbook: `Malee SEPTEMBER 69.xlsx`
+Updated source workbook: `Malee OCTOBER 69.xlsx`
 
-Source workbook modified: `2026-10-26 11:56:50`
+Source workbook modified: `2026-11-27 11:44:38`
 
 ## Monthly update steps
 
 1. Update the Excel workbook first using the MALEE MOC trade-report workflow.
-2. Save the new workbook in `<local MALEE workbook folder>` with the latest month name.
+2. Save the calculated dashboard source workbook in the project with the latest month name.
 3. Point `SOURCE_WORKBOOK` in `work/build_malee_dashboard_data.py` to the latest workbook path if the file name changed.
 4. Run `python -X utf8 .\work\build_malee_dashboard_data.py`.
 5. Start or refresh local host from `outputs\malee-apr69-dashboard`.
@@ -23,14 +23,16 @@ For Com Code 203000000 use the top 15 countries and add countries without workbo
 
 For HS 20098920 and 2009, match Thai and English country names and divide both raw value and quantity by 1,000,000. Keep Avg/Unit and world-less-coconut formulas. Extend every affected value, volume, and average-unit chart series together.
 
+For October, all five categories were pulled from MOC Open Data on 2026-11-27. The September Open Data totals were checked against the previously saved MOC reports. For October, juice Com Code and HS 2009 reconcile by country in baht and kilograms after converting metric tonnes to kilograms.
+
 ## Source mapping currently used
 
-- `ผลไม้กระป๋อง(Month)`: monthly country rows and total rows from Excel columns B:DB.
-- `ผลไม้กระป๋อง(Q)`: completed quarterly totals from the monthly quarter-total row 32, Excel columns B:AJ. Add a quarter only after all three monthly values exist; Q3/2569 is complete at September.
-- `ยอดส่งออกน้ำมะพร้าว`: HS 20098920 rows, quantity/value/avg unit, Excel columns C:BG.
-- `น้ำผลไม้`: HS 2009 rows, quantity/value/ASP plus world less coconut formulas, Excel columns C:CQ.
-- `น้ำผลไม้รายเดือน`: monthly country rows, other/total/coconut adjustment rows, Excel columns B:BR.
-- `นม`: monthly country rows and total rows, Excel columns B:BR.
+- `ผลไม้กระป๋อง(Month)`: monthly country rows and total rows from Excel columns B:DC.
+- `ผลไม้กระป๋อง(Q)`: completed quarterly totals from the monthly quarter-total row 32, Excel columns B:AJ. Q3/2569 remains the latest complete quarter at October.
+- `ยอดส่งออกน้ำมะพร้าว`: HS 20098920 rows, quantity/value/avg unit, Excel columns C:BH.
+- `น้ำผลไม้`: HS 2009 rows, quantity/value/ASP plus world less coconut formulas, Excel columns C:CR.
+- `น้ำผลไม้รายเดือน`: monthly country rows, other/total/coconut adjustment rows, Excel columns B:BS.
+- `นม`: monthly country rows and total rows, Excel columns B:BS.
 
 ## Calculation logic
 
@@ -43,6 +45,8 @@ For HS 20098920 and 2009, match Thai and English country names and divide both r
 
 ## Primary web sources for the workbook update
 
-- Ministry of Commerce Trade Report home: https://tradereport.moc.go.th/th
+- MOC publication schedule: https://tradereport.moc.go.th/th/documentpublish
 - MOC report: ตลาดส่งออกสำคัญของไทยรายสินค้า: https://tradereport.moc.go.th/th/stat/reportcomcodeexport04
 - MOC report: รายพิกัดศุลกากร: https://tradereport.moc.go.th/th/stat/reporthscodeexport01
+- MOC Com Code Open Data: https://tradereport.moc.go.th/opendata/exportcommoditycountries
+- MOC HS Open Data: https://tradereport.moc.go.th/opendata/exportharmonizecountries
